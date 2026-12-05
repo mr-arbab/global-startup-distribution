@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup Launch Finder · Global Startup Distribution Directory</title>
+<meta name="description" content="Find startup launch platforms, beta testers, software directories and editorial opportunities by product stage, type, budget and objective.">
+<meta property="og:title" content="Startup Launch Finder">
+<meta property="og:description" content="Match your startup to launch channels with public evidence and dated checks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mr-arbab.github.io/global-startup-distribution/">
+<link rel="canonical" href="https://mr-arbab.github.io/global-startup-distribution/">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header><div class="wrap bar"><a href="./">Startup Launch Finder</a><nav aria-label="Project links"><a href="https://github.com/mr-arbab/global-startup-distribution">GitHub</a><a href="https://joinphynixclub.com/">PhynixClub</a></nav></div></header>
+<main class="wrap">
+<section class="intro">
+<p class="eyebrow">Global Startup Distribution Directory</p>
+<h1>Where should I promote my startup?</h1>
+<p>Find channels that fit your product, budget and goal. Check the official requirements before you submit.</p>
+</section>
+<form id="filters" aria-label="Filter distribution channels">
+<label class="search">Search channels <input name="q" type="search" maxlength="120" placeholder="Name, audience or keyword"></label>
+<label>Stage <select name="stage"><option value="">All stages</option></select></label>
+<label>Product type <select name="type"><option value="">All product types</option></select></label>
+<label>Budget <select name="budget"><option value="">Any budget</option><option value="free">Free only</option><option value="paid">Paid options</option></select></label>
+<label>Objective <select name="objective"><option value="">All objectives</option></select></label>
+<label>Category <select name="category"><option value="">All categories</option></select></label>
+<button type="reset">Clear filters</button>
+</form>
+<section id="results" tabindex="-1" aria-labelledby="results-title">
+<div class="results-heading"><h2 id="results-title">Distribution channels</h2><div class="downloads"><a href="data/platforms.csv" download>Download CSV</a><a href="data/platforms.json" download>Download JSON</a></div></div>
+<p id="status" role="status">Loading distribution channels…</p>
+<div id="channels"></div>
+<noscript><p>Browse the directory in the linked CSV or JSON.</p></noscript>
+</section>
+</main>
+<footer class="wrap"><a href="https://github.com/mr-arbab/global-startup-distribution/blob/main/methodology.md">Verification methodology</a><a href="https://github.com/mr-arbab/global-startup-distribution/issues/new/choose">Suggest a correction</a></footer>
+</body>
+</html>

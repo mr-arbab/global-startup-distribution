@@ -1,0 +1,2483 @@
+[
+  {
+    "id": "ai-tools-directory",
+    "name": "AI Tools Directory",
+    "website": "https://aitoolsdirectory.com/",
+    "submission_url": "https://aitoolsdirectory.com/submit-tool",
+    "category": "AI Product Directories",
+    "description": "Submit a usable AI tool with transparent product pricing.",
+    "audience": "Consumers exploring AI tools",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Submit a usable AI tool with transparent product pricing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": "Submitting crypto products, waitlists or products with hidden prices.",
+    "estimated_effort": "moderate",
+    "best_use_case": "Submit a usable AI tool with transparent product pricing.",
+    "advantages": "Submit a usable AI tool with transparent product pricing.",
+    "limitations": "Manual review applies. Waitlists, hidden pricing and crypto tools are excluded.",
+    "evidence_urls": [
+      "https://aitoolsdirectory.com/submit-tool"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "aixploria",
+    "name": "AIxploria",
+    "website": "https://www.aixploria.com/en/",
+    "submission_url": "https://www.aixploria.com/en/submit-ai-tool-or-feature-company/",
+    "category": "AI Product Directories",
+    "description": "Review the AI tool submission and company feature options.",
+    "audience": "AI tool explorers",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Review the AI tool submission and company feature options.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Review the AI tool submission and company feature options.",
+    "advantages": "Review the AI tool submission and company feature options.",
+    "limitations": "Confirm which listing or placement the offer covers.",
+    "evidence_urls": [
+      "https://www.aixploria.com/en/submit-ai-tool-or-feature-company/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "future-tools",
+    "name": "Future Tools",
+    "website": "https://futuretools.io/",
+    "submission_url": "https://futuretools.io/submit-a-tool",
+    "category": "AI Product Directories",
+    "description": "Use the nomination form with a URL, category and product pricing details.",
+    "audience": "AI tool explorers",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Use the nomination form with a URL, category and product pricing details.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Use the nomination form with a URL, category and product pricing details.",
+    "advantages": "Use the nomination form with a URL, category and product pricing details.",
+    "limitations": "The form describes editorial review. The pricing selector describes your product.",
+    "evidence_urls": [
+      "https://futuretools.io/submit-a-tool"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "toolify",
+    "name": "Toolify",
+    "website": "https://www.toolify.ai/",
+    "submission_url": "https://www.toolify.ai/submit",
+    "category": "AI Product Directories",
+    "description": "Review the submission package and prepare a working AI product URL.",
+    "audience": "AI software shoppers",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 99,
+    "original_price": 99,
+    "original_currency": "USD",
+    "pricing_notes": "Standard AI tool listing package shown at USD 99.",
+    "review_required": null,
+    "submission_requirements": "Review the submission package and prepare a working AI product URL.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Review the submission package and prepare a working AI product URL.",
+    "advantages": "Review the submission package and prepare a working AI product URL.",
+    "limitations": "Advertising is a separate offering. Check current package costs before paying.",
+    "evidence_urls": [
+      "https://www.toolify.ai/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "topai-tools",
+    "name": "TopAI.tools",
+    "website": "https://topai.tools/",
+    "submission_url": "https://topai.tools/submit",
+    "category": "AI Product Directories",
+    "description": "Choose a listing package and submit a usable AI product.",
+    "audience": "AI tool shoppers",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 47,
+    "original_price": 47,
+    "original_currency": "USD",
+    "pricing_notes": "Fast Track was USD 47. A separate featured package was USD 229.",
+    "review_required": true,
+    "submission_requirements": "Choose a listing package and submit a usable AI product.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Choose a listing package and submit a usable AI product.",
+    "advantages": "Choose a listing package and submit a usable AI product.",
+    "limitations": "All submissions undergo editorial review. Check displayed prices before checkout.",
+    "evidence_urls": [
+      "https://topai.tools/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "vibeleaderboard",
+    "name": "VibeLeaderboard",
+    "website": "https://www.vibeleaderboard.ai/",
+    "submission_url": null,
+    "category": "AI Product Directories",
+    "description": "Use the public submission flow and include current first-party documentation.",
+    "audience": "AI coding tool users",
+    "supported_product_types": [
+      "ai",
+      "developer tool"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Use the public submission flow and include current first-party documentation.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Use the public submission flow and include current first-party documentation.",
+    "advantages": "Use the public submission flow and include current first-party documentation.",
+    "limitations": "The catalog focuses on coding tools and editorially reviews submissions.",
+    "evidence_urls": [
+      "https://www.vibeleaderboard.ai/contact"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "betalist",
+    "name": "BetaList",
+    "website": "https://betalist.com/",
+    "submission_url": "https://betalist.com/submissions/new",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Check submission criteria and provide a landing page with an opt-in or usable product.",
+    "audience": "Early adopters of internet startups",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app"
+    ],
+    "eligible_product_stages": [
+      "pre-launch",
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": "The submission flow includes choosing a plan and payment. Public baseline amount and any free path were not established.",
+    "review_required": true,
+    "submission_requirements": "Check submission criteria and provide a landing page with an opt-in or usable product.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check submission criteria and provide a landing page with an opt-in or usable product.",
+    "advantages": "Check submission criteria and provide a landing page with an opt-in or usable product.",
+    "limitations": "Editorial review applies. Verify current fees before committing.",
+    "evidence_urls": [
+      "https://betalist.com/help",
+      "https://betalist.com/submissions/new"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "betatesting",
+    "name": "BetaTesting",
+    "website": "https://betatesting.com/",
+    "submission_url": "https://betatesting.com/pricing",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Define device, audience and task requirements before starting a test.",
+    "audience": "Recruited participants",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": "Consult the linked official route for current terms.",
+    "review_required": null,
+    "submission_requirements": "Define device, audience and task requirements before starting a test.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Define device, audience and task requirements before starting a test.",
+    "advantages": "Define device, audience and task requirements before starting a test.",
+    "limitations": "Check participant and project costs. This is a research recruitment service.",
+    "evidence_urls": [
+      "https://betatesting.com/pricing"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "google-play-testing-tracks",
+    "name": "Google Play testing tracks",
+    "website": "https://play.google.com/",
+    "submission_url": "https://play.google.com/console/",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Use the appropriate Play Console test track and prepare an opt-in link.",
+    "audience": "Android app testers",
+    "supported_product_types": [
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "beta"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 25,
+    "original_price": 25,
+    "original_currency": "USD",
+    "pricing_notes": "One-time Play Console developer registration fee.",
+    "review_required": null,
+    "submission_requirements": "Use the appropriate Play Console test track and prepare an opt-in link.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Use the appropriate Play Console test track and prepare an opt-in link.",
+    "advantages": "Use the appropriate Play Console test track and prepare an opt-in link.",
+    "limitations": "Account and testing prerequisites vary. Recruit testers for closed tracks.",
+    "evidence_urls": [
+      "https://support.google.com/googleplay/android-developer/answer/9845334",
+      "https://support.google.com/googleplay/android-developer/answer/6112435"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": "Use the appropriate Play Console test track and prepare an opt-in link."
+  },
+  {
+    "id": "r-betatests",
+    "name": "r/betatests",
+    "website": "https://www.reddit.com/r/betatests/",
+    "submission_url": "https://www.reddit.com/r/betatests/submit/",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Check recent activity and post clear testing instructions if allowed.",
+    "audience": "Community beta testers",
+    "supported_product_types": [
+      "mobile app",
+      "web app",
+      "saas",
+      "ai",
+      "developer tool",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "beta"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Check recent activity and post clear testing instructions if allowed.",
+    "promotion_rules": "Participation is voluntary. Check moderator rules and current activity.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check recent activity and post clear testing instructions if allowed.",
+    "advantages": "Check recent activity and post clear testing instructions if allowed.",
+    "limitations": "Participation is voluntary. Check moderator rules and current activity.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/betatests/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "r-testflight",
+    "name": "r/TestFlight",
+    "website": "https://www.reddit.com/r/TestFlight/",
+    "submission_url": "https://www.reddit.com/r/TestFlight/submit/",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Share an eligible TestFlight invitation with a specific test request.",
+    "audience": "Apple-platform beta testers",
+    "supported_product_types": [
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "beta"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Share an eligible TestFlight invitation with a specific test request.",
+    "promotion_rules": "Requires a TestFlight build and compliance with subreddit rules.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Share an eligible TestFlight invitation with a specific test request.",
+    "advantages": "Share an eligible TestFlight invitation with a specific test request.",
+    "limitations": "Requires a TestFlight build and compliance with subreddit rules.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/TestFlight/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "testflight",
+    "name": "TestFlight",
+    "website": "https://developer.apple.com/testflight/",
+    "submission_url": "https://appstoreconnect.apple.com/",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Upload a beta build and distribute it to external testers by invitation or public link.",
+    "audience": "Apple app testers you recruit",
+    "supported_product_types": [
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "beta"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 99,
+    "original_price": 99,
+    "original_currency": "USD",
+    "pricing_notes": "Annual Apple Developer Program fee, commonly USD 99 or local equivalent.",
+    "review_required": true,
+    "submission_requirements": "Upload a beta build and distribute it to external testers by invitation or public link.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Upload a beta build and distribute it to external testers by invitation or public link.",
+    "advantages": "Upload a beta build and distribute it to external testers by invitation or public link.",
+    "limitations": "External review may apply. Bring your own recruitment audience.",
+    "evidence_urls": [
+      "https://developer.apple.com/testflight/",
+      "https://developer.apple.com/programs/whats-included/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": "Upload a beta build and distribute it to external testers by invitation or public link."
+  },
+  {
+    "id": "user-interviews",
+    "name": "User Interviews",
+    "website": "https://www.userinterviews.com/",
+    "submission_url": "https://www.userinterviews.com/pricing",
+    "category": "Beta Testing and Early Adopter Communities",
+    "description": "Screen participants against a target customer profile and define test tasks.",
+    "audience": "Recruited research participants",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "idea",
+      "pre-launch",
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": "Consult the linked official route for current terms.",
+    "review_required": null,
+    "submission_requirements": "Screen participants against a target customer profile and define test tasks.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Screen participants against a target customer profile and define test tasks.",
+    "advantages": "Screen participants against a target customer profile and define test tasks.",
+    "limitations": "Recruiting and participant incentives may be separate expenses.",
+    "evidence_urls": [
+      "https://www.userinterviews.com/pricing"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "beta testers",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "apple-app-store",
+    "name": "Apple App Store",
+    "website": "https://apps.apple.com/",
+    "submission_url": "https://appstoreconnect.apple.com/",
+    "category": "Business and Product Discovery Networks",
+    "description": "Use App Store Connect and prepare a review-ready Apple app and store listing.",
+    "audience": "Apple app customers",
+    "supported_product_types": [
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 99,
+    "original_price": 99,
+    "original_currency": "USD",
+    "pricing_notes": "Annual Apple Developer Program fee, commonly USD 99 or local equivalent.",
+    "review_required": true,
+    "submission_requirements": "Use App Store Connect and prepare a review-ready Apple app and store listing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Use App Store Connect and prepare a review-ready Apple app and store listing.",
+    "advantages": "Use App Store Connect and prepare a review-ready Apple app and store listing.",
+    "limitations": "Requires program membership and app review. Device and market compatibility apply.",
+    "evidence_urls": [
+      "https://developer.apple.com/app-store/submitting/",
+      "https://developer.apple.com/programs/whats-included/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": "Use App Store Connect and prepare a review-ready Apple app and store listing."
+  },
+  {
+    "id": "chrome-web-store",
+    "name": "Chrome Web Store",
+    "website": "https://chromewebstore.google.com/",
+    "submission_url": "https://chrome.google.com/webstore/devconsole/",
+    "category": "Business and Product Discovery Networks",
+    "description": "Register as a developer and submit a Chrome extension under store policies.",
+    "audience": "Chrome extension users",
+    "supported_product_types": [
+      "developer tool",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": "Consult the linked official route for current terms.",
+    "review_required": true,
+    "submission_requirements": "Register as a developer and submit a Chrome extension under store policies.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Register as a developer and submit a Chrome extension under store policies.",
+    "advantages": "Register as a developer and submit a Chrome extension under store policies.",
+    "limitations": "One-time registration fee. Confirm the amount in the dashboard.",
+    "evidence_urls": [
+      "https://developer.chrome.com/docs/webstore/register"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "dealroom",
+    "name": "Dealroom",
+    "website": "https://dealroom.co/",
+    "submission_url": null,
+    "category": "Business and Product Discovery Networks",
+    "description": "Check how to add or claim the company before preparing an ecosystem profile.",
+    "audience": "Startup ecosystem analysts and investors",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Check how to add or claim the company before preparing an ecosystem profile.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check how to add or claim the company before preparing an ecosystem profile.",
+    "advantages": "Check how to add or claim the company before preparing an ecosystem profile.",
+    "limitations": "Confirm the profile edit route and access terms. This is company discovery.",
+    "evidence_urls": [
+      "https://dealroom.co/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "european-alternatives",
+    "name": "European Alternatives",
+    "website": "https://european-alternatives.eu/",
+    "submission_url": "https://european-alternatives.eu/about#suggesting-a-productservice",
+    "category": "Business and Product Discovery Networks",
+    "description": "Use the registered suggestion tool for a product in an existing category.",
+    "audience": "People looking for European digital services",
+    "supported_product_types": [
+      "saas",
+      "developer tool",
+      "web app",
+      "open source",
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": [
+      "EU, EEA, EFTA, DCFTA or UK"
+    ],
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Use the registered suggestion tool for a product in an existing category.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Use the registered suggestion tool for a product in an existing category.",
+    "advantages": "Use the registered suggestion tool for a product in an existing category.",
+    "limitations": "Company and parent-company location requirements apply. Avoid email suggestions.",
+    "evidence_urls": [
+      "https://european-alternatives.eu/about"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "firefox-add-ons",
+    "name": "Firefox Add-ons",
+    "website": "https://addons.mozilla.org/",
+    "submission_url": "https://addons.mozilla.org/en-US/developers/",
+    "category": "Business and Product Discovery Networks",
+    "description": "Sign in to Developer Hub to submit a Firefox extension or theme.",
+    "audience": "Firefox extension users",
+    "supported_product_types": [
+      "developer tool",
+      "web app",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Sign in to Developer Hub to submit a Firefox extension or theme.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Sign in to Developer Hub to submit a Firefox extension or theme.",
+    "advantages": "Sign in to Developer Hub to submit a Firefox extension or theme.",
+    "limitations": "Prepare an actual Firefox add-on and confirm current review and listing terms.",
+    "evidence_urls": [
+      "https://addons.mozilla.org/en-US/developers/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "google-play-production-listing",
+    "name": "Google Play production listing",
+    "website": "https://play.google.com/store/apps",
+    "submission_url": "https://play.google.com/console/",
+    "category": "Business and Product Discovery Networks",
+    "description": "Create a production release for an Android app with policy-compliant metadata.",
+    "audience": "Android app customers",
+    "supported_product_types": [
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 25,
+    "original_price": 25,
+    "original_currency": "USD",
+    "pricing_notes": "One-time Play Console developer registration fee.",
+    "review_required": true,
+    "submission_requirements": "Create a production release for an Android app with policy-compliant metadata.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Create a production release for an Android app with policy-compliant metadata.",
+    "advantages": "Create a production release for an Android app with policy-compliant metadata.",
+    "limitations": "New personal accounts can have testing prerequisites. Google reviews submissions.",
+    "evidence_urls": [
+      "https://support.google.com/googleplay/android-developer/answer/9859751",
+      "https://support.google.com/googleplay/android-developer/answer/6112435"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": "Create a production release for an Android app with policy-compliant metadata."
+  },
+  {
+    "id": "itch-io",
+    "name": "itch.io",
+    "website": "https://itch.io/",
+    "submission_url": "https://itch.io/game/new",
+    "category": "Business and Product Discovery Networks",
+    "description": "Create an indie game or creator-tool page with playable content or downloads.",
+    "audience": "Indie game players and creators",
+    "supported_product_types": [
+      "other",
+      "open source",
+      "web app"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Create an indie game or creator-tool page with playable content or downloads.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Create an indie game or creator-tool page with playable content or downloads.",
+    "advantages": "Create an indie game or creator-tool page with playable content or downloads.",
+    "limitations": "Game-oriented audience. Review marketplace rules if you intend to sell.",
+    "evidence_urls": [
+      "https://itch.io/docs/creators/getting-started"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": "Create an indie game or creator-tool page with playable content or downloads."
+  },
+  {
+    "id": "microsoft-store-for-windows",
+    "name": "Microsoft Store for Windows",
+    "website": "https://apps.microsoft.com/",
+    "submission_url": "https://partner.microsoft.com/dashboard",
+    "category": "Business and Product Discovery Networks",
+    "description": "Prepare a supported Windows package or eligible PWA and check Partner Center onboarding.",
+    "audience": "Windows app and game users",
+    "supported_product_types": [
+      "web app",
+      "developer tool",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Prepare a supported Windows package or eligible PWA and check Partner Center onboarding.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Prepare a supported Windows package or eligible PWA and check Partner Center onboarding.",
+    "advantages": "Prepare a supported Windows package or eligible PWA and check Partner Center onboarding.",
+    "limitations": "Package type determines the submission process. Confirm account-specific fees.",
+    "evidence_urls": [
+      "https://learn.microsoft.com/en-us/windows/apps/publish/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "shopify-app-store",
+    "name": "Shopify App Store",
+    "website": "https://apps.shopify.com/",
+    "submission_url": null,
+    "category": "Business and Product Discovery Networks",
+    "description": "Check partner review requirements for an app that integrates with Shopify.",
+    "audience": "Shopify merchants",
+    "supported_product_types": [
+      "saas",
+      "developer tool",
+      "web app"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Check partner review requirements for an app that integrates with Shopify.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check partner review requirements for an app that integrates with Shopify.",
+    "advantages": "Check partner review requirements for an app that integrates with Shopify.",
+    "limitations": "General web apps are ineligible without the relevant Shopify integration.",
+    "evidence_urls": [
+      "https://apps.shopify.com/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "steam-direct",
+    "name": "Steam Direct",
+    "website": "https://store.steampowered.com/",
+    "submission_url": "https://partner.steamgames.com/",
+    "category": "Business and Product Discovery Networks",
+    "description": "Use Steamworks onboarding for an eligible PC game or software title.",
+    "audience": "PC game players",
+    "supported_product_types": [
+      "other"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 100,
+    "original_price": 100,
+    "original_currency": "USD",
+    "pricing_notes": "USD 100 per app, subject to Steamworks terms.",
+    "review_required": true,
+    "submission_requirements": "Use Steamworks onboarding for an eligible PC game or software title.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Use Steamworks onboarding for an eligible PC game or software title.",
+    "advantages": "Use Steamworks onboarding for an eligible PC game or software title.",
+    "limitations": "A fee applies per product. Release review and onboarding requirements apply.",
+    "evidence_urls": [
+      "https://partner.steamgames.com/doc/gettingstarted/appfee"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": "Use Steamworks onboarding for an eligible PC game or software title."
+  },
+  {
+    "id": "dev-community",
+    "name": "DEV Community",
+    "website": "https://dev.to/",
+    "submission_url": "https://dev.to/new",
+    "category": "Developer and Open Source Communities",
+    "description": "Publish a tutorial with a reproducible example and disclose your product connection.",
+    "audience": "Software developers",
+    "supported_product_types": [
+      "developer tool",
+      "open source",
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Publish a tutorial with a reproducible example and disclose your product connection.",
+    "promotion_rules": "Respect the code of conduct and avoid low-value promotional posts.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Publish a tutorial with a reproducible example and disclose your product connection.",
+    "advantages": "Publish a tutorial with a reproducible example and disclose your product connection.",
+    "limitations": "Respect the code of conduct and avoid low-value promotional posts.",
+    "evidence_urls": [
+      "https://dev.to/code-of-conduct"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback",
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "docker-hub",
+    "name": "Docker Hub",
+    "website": "https://hub.docker.com/",
+    "submission_url": null,
+    "category": "Developer and Open Source Communities",
+    "description": "Publish a public container image and document how to run it.",
+    "audience": "Container users",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "freemium",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Publish a public container image and document how to run it.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Publish a public container image and document how to run it.",
+    "advantages": "Publish a public container image and document how to run it.",
+    "limitations": "Account limits and usage terms can apply. Package discovery depends on the use case.",
+    "evidence_urls": [
+      "https://docs.docker.com/docker-hub/repos/create/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": "Publish a public container image and document how to run it."
+  },
+  {
+    "id": "github-releases",
+    "name": "GitHub Releases",
+    "website": "https://github.com/",
+    "submission_url": null,
+    "category": "Developer and Open Source Communities",
+    "description": "Publish a release from a public repository with a tag and useful release notes.",
+    "audience": "Repository users and developers",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": false,
+    "submission_requirements": "Publish a release from a public repository with a tag and useful release notes.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Publish a release from a public repository with a tag and useful release notes.",
+    "advantages": "Publish a release from a public repository with a tag and useful release notes.",
+    "limitations": "Requires repository write access. Releases primarily serve people who already find the project.",
+    "evidence_urls": [
+      "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": "Publish a release from a public repository with a tag and useful release notes."
+  },
+  {
+    "id": "lobsters",
+    "name": "Lobsters",
+    "website": "https://lobste.rs/",
+    "submission_url": null,
+    "category": "Developer and Open Source Communities",
+    "description": "Participate through an invitation and share a technically substantive project when appropriate.",
+    "audience": "Computing practitioners",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Participate through an invitation and share a technically substantive project when appropriate.",
+    "promotion_rules": "Posting requires an invitation. Read community norms before sharing your own work.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Participate through an invitation and share a technically substantive project when appropriate.",
+    "advantages": "Participate through an invitation and share a technically substantive project when appropriate.",
+    "limitations": "Posting requires an invitation. Read community norms before sharing your own work.",
+    "evidence_urls": [
+      "https://lobste.rs/about"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "npm-registry",
+    "name": "npm Registry",
+    "website": "https://www.npmjs.com/",
+    "submission_url": null,
+    "category": "Developer and Open Source Communities",
+    "description": "Publish an installable public npm package with a README and appropriate metadata.",
+    "audience": "JavaScript developers",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": false,
+    "submission_requirements": "Publish an installable public npm package with a README and appropriate metadata.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Publish an installable public npm package with a README and appropriate metadata.",
+    "advantages": "Publish an installable public npm package with a README and appropriate metadata.",
+    "limitations": "Follow registry policy and authentication requirements. This route serves installable packages.",
+    "evidence_urls": [
+      "https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": "Publish an installable public npm package with a README and appropriate metadata."
+  },
+  {
+    "id": "python-package-index",
+    "name": "Python Package Index",
+    "website": "https://pypi.org/",
+    "submission_url": null,
+    "category": "Developer and Open Source Communities",
+    "description": "Build and upload a Python distribution with installation instructions.",
+    "audience": "Python developers",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": false,
+    "submission_requirements": "Build and upload a Python distribution with installation instructions.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Build and upload a Python distribution with installation instructions.",
+    "advantages": "Build and upload a Python distribution with installation instructions.",
+    "limitations": "Requires a real Python package and publisher authentication.",
+    "evidence_urls": [
+      "https://packaging.python.org/en/latest/tutorials/packaging-projects/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": "Build and upload a Python distribution with installation instructions."
+  },
+  {
+    "id": "show-hn",
+    "name": "Show HN",
+    "website": "https://news.ycombinator.com/show",
+    "submission_url": "https://news.ycombinator.com/submit",
+    "category": "Developer and Open Source Communities",
+    "description": "Post a project you made that readers can try and participate in the thread.",
+    "audience": "Technical early adopters",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": false,
+    "submission_requirements": "Post a project you made that readers can try and participate in the thread.",
+    "promotion_rules": "Landing pages and fundraisers are ineligible. Do not ask for votes or comments.",
+    "prohibited_behaviors": "Asking for votes or comments.",
+    "estimated_effort": "moderate",
+    "best_use_case": "Post a project you made that readers can try and participate in the thread.",
+    "advantages": "Post a project you made that readers can try and participate in the thread.",
+    "limitations": "Landing pages and fundraisers are ineligible. Do not ask for votes or comments.",
+    "evidence_urls": [
+      "https://news.ycombinator.com/showhn.html"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback",
+      "discovery"
+    ],
+    "eligibility_note": "Post a project you made that readers can try and participate in the thread."
+  },
+  {
+    "id": "visual-studio-marketplace-for-vs-code",
+    "name": "Visual Studio Marketplace for VS Code",
+    "website": "https://marketplace.visualstudio.com/vscode",
+    "submission_url": "https://marketplace.visualstudio.com/manage",
+    "category": "Developer and Open Source Communities",
+    "description": "Create a publisher and package a functioning VS Code extension before publishing.",
+    "audience": "VS Code users",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Create a publisher and package a functioning VS Code extension before publishing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Create a publisher and package a functioning VS Code extension before publishing.",
+    "advantages": "Create a publisher and package a functioning VS Code extension before publishing.",
+    "limitations": "Only relevant to compatible extensions. Follow marketplace packaging and authentication instructions.",
+    "evidence_urls": [
+      "https://code.visualstudio.com/api/working-with-extensions/publishing-extension"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "indie-hackers",
+    "name": "Indie Hackers",
+    "website": "https://www.indiehackers.com/",
+    "submission_url": null,
+    "category": "Founder and Entrepreneur Communities",
+    "description": "Share a practical experiment and ask a specific founder question.",
+    "audience": "Independent business builders",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "idea",
+      "pre-launch",
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Share a practical experiment and ask a specific founder question.",
+    "promotion_rules": "Check posting norms and current access before including a product link.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Share a practical experiment and ask a specific founder question.",
+    "advantages": "Share a practical experiment and ask a specific founder question.",
+    "limitations": "Check posting norms and current access before including a product link.",
+    "evidence_urls": [
+      "https://www.indiehackers.com/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "r-saas",
+    "name": "r/SaaS",
+    "website": "https://www.reddit.com/r/SaaS/",
+    "submission_url": null,
+    "category": "Founder and Entrepreneur Communities",
+    "description": "Contribute a concrete SaaS lesson or a specific operating question.",
+    "audience": "SaaS founders",
+    "supported_product_types": [
+      "saas"
+    ],
+    "eligible_product_stages": [
+      "idea",
+      "pre-launch",
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Contribute a concrete SaaS lesson or a specific operating question.",
+    "promotion_rules": "Review current moderation rules before including links or asking for testers.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Contribute a concrete SaaS lesson or a specific operating question.",
+    "advantages": "Contribute a concrete SaaS lesson or a specific operating question.",
+    "limitations": "Review current moderation rules before including links or asking for testers.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/SaaS/about/rules/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "r-sideproject",
+    "name": "r/SideProject",
+    "website": "https://www.reddit.com/r/SideProject/",
+    "submission_url": "https://www.reddit.com/r/SideProject/submit/",
+    "category": "Founder and Entrepreneur Communities",
+    "description": "Share a demo and ask a focused feedback question.",
+    "audience": "Side-project builders",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Share a demo and ask a focused feedback question.",
+    "promotion_rules": "Read the current community rules and avoid repetitive cross-posting.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Share a demo and ask a focused feedback question.",
+    "advantages": "Share a demo and ask a focused feedback question.",
+    "limitations": "Read the current community rules and avoid repetitive cross-posting.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/SideProject/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback",
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "r-sideprojects",
+    "name": "r/sideprojects",
+    "website": "https://www.reddit.com/r/sideprojects/",
+    "submission_url": "https://www.reddit.com/r/sideprojects/submit/",
+    "category": "Founder and Entrepreneur Communities",
+    "description": "Share a small project or ask for help with a specific problem.",
+    "audience": "Independent makers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Share a small project or ask for help with a specific problem.",
+    "promotion_rules": "A distinct community from r/SideProject. Check moderation rules first.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Share a small project or ask for help with a specific problem.",
+    "advantages": "Share a small project or ask for help with a specific problem.",
+    "limitations": "A distinct community from r/SideProject. Check moderation rules first.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/sideprojects/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "r-startups",
+    "name": "r/startups",
+    "website": "https://www.reddit.com/r/startups/",
+    "submission_url": null,
+    "category": "Founder and Entrepreneur Communities",
+    "description": "Ask a founder question or use the designated sharing thread if permitted.",
+    "audience": "Startup founders and operators",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "idea",
+      "pre-launch",
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "community",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Ordinary Reddit participation has no posting charge. Account eligibility and subreddit rules apply.",
+    "review_required": null,
+    "submission_requirements": "Ask a founder question or use the designated sharing thread if permitted.",
+    "promotion_rules": "Expect strict restrictions on self-promotion and solicitation.",
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Ask a founder question or use the designated sharing thread if permitted.",
+    "advantages": "Ask a founder question or use the designated sharing thread if permitted.",
+    "limitations": "Expect strict restrictions on self-promotion and solicitation.",
+    "evidence_urls": [
+      "https://www.reddit.com/r/startups/about/rules/",
+      "https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "awesome-indie",
+    "name": "Awesome Indie",
+    "website": "https://awesomeindie.com/",
+    "submission_url": "https://awesomeindie.com/submit",
+    "category": "Product Launch Platforms",
+    "description": "Add a product URL and choose a launch route after review.",
+    "audience": "Independent makers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free_queue",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Add a product URL and choose a launch route after review.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Add a product URL and choose a launch route after review.",
+    "advantages": "Add a product URL and choose a launch route after review.",
+    "limitations": "The free route has a queue. The page lists a $9.99 skip-the-line option.",
+    "evidence_urls": [
+      "https://awesomeindie.com/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "devhunt",
+    "name": "DevHunt",
+    "website": "https://devhunt.org/",
+    "submission_url": "https://devhunt.org/account/tools/new",
+    "category": "Product Launch Platforms",
+    "description": "Show a tool built for developers with a working demo or repository.",
+    "audience": "Developers",
+    "supported_product_types": [
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Show a tool built for developers with a working demo or repository.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Show a tool built for developers with a working demo or repository.",
+    "advantages": "Show a tool built for developers with a working demo or repository.",
+    "limitations": "Confirm whether your chosen exposure is a directory listing or a launch.",
+    "evidence_urls": [
+      "https://devhunt.org/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "fazier",
+    "name": "Fazier",
+    "website": "https://fazier.com/",
+    "submission_url": "https://fazier.com/submit",
+    "category": "Product Launch Platforms",
+    "description": "Submit a product and compare the standard queue, badge option and paid placement.",
+    "audience": "Tech makers and early adopters",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free_queue",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": "Free route shown alongside paid placement and a badge option.",
+    "review_required": true,
+    "submission_requirements": "Submit a product and compare the standard queue, badge option and paid placement.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Submit a product and compare the standard queue, badge option and paid placement.",
+    "advantages": "Submit a product and compare the standard queue, badge option and paid placement.",
+    "limitations": "Review applies. Check the listing plan and its requirements on the submission page.",
+    "evidence_urls": [
+      "https://fazier.com/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "launching-next",
+    "name": "Launching Next",
+    "website": "https://www.launchingnext.com/",
+    "submission_url": "https://www.launchingnext.com/submit/",
+    "category": "Product Launch Platforms",
+    "description": "Submit project information and wait for editorial review.",
+    "audience": "Startup explorers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free_queue",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Submit project information and wait for editorial review.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Submit project information and wait for editorial review.",
+    "advantages": "Submit project information and wait for editorial review.",
+    "limitations": "The $99 upgrade accelerates consideration. Publication is discretionary.",
+    "evidence_urls": [
+      "https://www.launchingnext.com/submit/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "peerlist-launchpad",
+    "name": "Peerlist Launchpad",
+    "website": "https://peerlist.io/launchpad",
+    "submission_url": null,
+    "category": "Product Launch Platforms",
+    "description": "Submit a project from a verified Peerlist profile.",
+    "audience": "Designers and developers",
+    "supported_product_types": [
+      "developer tool",
+      "web app",
+      "open source",
+      "saas",
+      "ai",
+      "mobile app"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Submit a project from a verified Peerlist profile.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Submit a project from a verified Peerlist profile.",
+    "advantages": "Submit a project from a verified Peerlist profile.",
+    "limitations": "Check current launch terms and profile verification before scheduling.",
+    "evidence_urls": [
+      "https://peerlist.io/scroll/post/ACTHOK8Q9KRBE8GML2AMLAPBBR9689"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "pitchwall",
+    "name": "PitchWall",
+    "website": "https://pitchwall.co/",
+    "submission_url": "https://pitchwall.co/submit",
+    "category": "Product Launch Platforms",
+    "description": "Choose the free launch or review the paid promotion bundles.",
+    "audience": "Founders and tech early adopters",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "freemium",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Choose the free launch or review the paid promotion bundles.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Choose the free launch or review the paid promotion bundles.",
+    "advantages": "Choose the free launch or review the paid promotion bundles.",
+    "limitations": "Paid bundles offer additional placements. Check current package terms.",
+    "evidence_urls": [
+      "https://pitchwall.co/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "product-hunt",
+    "name": "Product Hunt",
+    "website": "https://www.producthunt.com/",
+    "submission_url": "https://www.producthunt.com/posts/new",
+    "category": "Product Launch Platforms",
+    "description": "Launch a usable product with a verified personal account, product URL and gallery assets.",
+    "audience": "Tech early adopters",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "free",
+    "free_submission": true,
+    "price_usd": 0,
+    "original_price": 0,
+    "original_currency": "USD",
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Launch a usable product with a verified personal account, product URL and gallery assets.",
+    "promotion_rules": "Featuring is discretionary. Do not solicit votes.",
+    "prohibited_behaviors": "Soliciting or buying upvotes.",
+    "estimated_effort": "moderate",
+    "best_use_case": "Launch a usable product with a verified personal account, product URL and gallery assets.",
+    "advantages": "Launch a usable product with a verified personal account, product URL and gallery assets.",
+    "limitations": "Featuring is discretionary. Do not solicit votes.",
+    "evidence_urls": [
+      "https://help.producthunt.com/en/articles/17734646-8-launch-faq-and-myths"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "uneed",
+    "name": "Uneed",
+    "website": "https://www.uneed.best/",
+    "submission_url": "https://www.uneed.best/submit-a-tool",
+    "category": "Product Launch Platforms",
+    "description": "Start with a working product URL and fill in the launch details.",
+    "audience": "Tech makers and product explorers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "web app",
+      "mobile app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "paid",
+    "free_submission": false,
+    "price_usd": 19.99,
+    "original_price": 19.99,
+    "original_currency": "USD",
+    "pricing_notes": "Public free queue paused until January 1 per the pricing page. USD 19.99 Fast-track and USD 39.99 Skip the Line were shown.",
+    "review_required": null,
+    "submission_requirements": "Start with a working product URL and fill in the launch details.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Start with a working product URL and fill in the launch details.",
+    "advantages": "Start with a working product URL and fill in the launch details.",
+    "limitations": "The standard free queue was paused when checked. Confirm current slot availability.",
+    "evidence_urls": [
+      "https://www.uneed.best/submit-a-tool",
+      "https://www.uneed.best/pricing"
+    ],
+    "evidence_type": "official",
+    "verification_status": "verified",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "feedback"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "alternativeto",
+    "name": "AlternativeTo",
+    "website": "https://alternativeto.net/",
+    "submission_url": "https://alternativeto.net/faq/#add-a-new-application",
+    "category": "Software Discovery Directories",
+    "description": "Use Add a new application and supply accurate software details.",
+    "audience": "People comparing software alternatives",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Use Add a new application and supply accurate software details.",
+    "promotion_rules": "Applications are moderated. Profile advertising is prohibited.",
+    "prohibited_behaviors": "Profile advertising.",
+    "estimated_effort": "moderate",
+    "best_use_case": "Use Add a new application and supply accurate software details.",
+    "advantages": "Use Add a new application and supply accurate software details.",
+    "limitations": "Applications are moderated. Profile advertising is prohibited.",
+    "evidence_urls": [
+      "https://alternativeto.net/faq/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "capterra",
+    "name": "Capterra",
+    "website": "https://www.capterra.com/",
+    "submission_url": "https://www.capterra.com/vendors/",
+    "category": "Software Discovery Directories",
+    "description": "Start from the vendor landing page to request or manage a software listing.",
+    "audience": "Business software buyers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Start from the vendor landing page to request or manage a software listing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Start from the vendor landing page to request or manage a software listing.",
+    "advantages": "Start from the vendor landing page to request or manage a software listing.",
+    "limitations": "Confirm current onboarding and baseline listing terms.",
+    "evidence_urls": [
+      "https://www.capterra.com/vendors/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "g2",
+    "name": "G2",
+    "website": "https://www.g2.com/",
+    "submission_url": "https://sell.g2.com/create-a-profile",
+    "category": "Software Discovery Directories",
+    "description": "Create a basic profile for purchasable business software.",
+    "audience": "Business software buyers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": "The official profile creation page describes onboarding. A baseline price was not established from the reviewed page.",
+    "review_required": null,
+    "submission_requirements": "Create a basic profile for purchasable business software.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Create a basic profile for purchasable business software.",
+    "advantages": "Create a basic profile for purchasable business software.",
+    "limitations": "G2 determines category and profile eligibility. Paid vendor products are separate.",
+    "evidence_urls": [
+      "https://sell.g2.com/create-a-profile"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "saashub",
+    "name": "SaaSHub",
+    "website": "https://www.saashub.com/",
+    "submission_url": "https://www.saashub.com/submit",
+    "category": "Software Discovery Directories",
+    "description": "Start with the product submission workflow and prepare comparison details.",
+    "audience": "Software comparison shoppers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "web app",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Start with the product submission workflow and prepare comparison details.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Start with the product submission workflow and prepare comparison details.",
+    "advantages": "Start with the product submission workflow and prepare comparison details.",
+    "limitations": "The free submission-assistance tool alone does not establish listing terms.",
+    "evidence_urls": [
+      "https://www.saashub.com/submit"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "sourceforge-business-software",
+    "name": "SourceForge Business Software",
+    "website": "https://sourceforge.net/software/",
+    "submission_url": "https://sourceforge.net/software/vendors/",
+    "category": "Software Discovery Directories",
+    "description": "Use the vendor route to explore a product comparison listing.",
+    "audience": "Business software buyers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "open source"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": null,
+    "submission_requirements": "Use the vendor route to explore a product comparison listing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "moderate",
+    "best_use_case": "Use the vendor route to explore a product comparison listing.",
+    "advantages": "Use the vendor route to explore a product comparison listing.",
+    "limitations": "Paid placements are available. Confirm baseline listing terms with the vendor team.",
+    "evidence_urls": [
+      "https://sourceforge.net/software/vendors/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery",
+      "customer acquisition"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "geekwire-tips",
+    "name": "GeekWire tips",
+    "website": "https://www.geekwire.com/",
+    "submission_url": "https://www.geekwire.com/tips/",
+    "category": "Startup Media, Newsletters and Editorial Opportunities",
+    "description": "Send a documented news tip with a credible Pacific Northwest connection.",
+    "audience": "Pacific Northwest technology readers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": [
+      "US Pacific Northwest"
+    ],
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Send a documented news tip with a credible Pacific Northwest connection.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Send a documented news tip with a credible Pacific Northwest connection.",
+    "advantages": "Send a documented news tip with a credible Pacific Northwest connection.",
+    "limitations": "Editorial coverage is discretionary and the regional angle matters.",
+    "evidence_urls": [
+      "https://www.geekwire.com/tips/",
+      "https://www.geekwire.com/focus/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "startup-daily",
+    "name": "Startup Daily",
+    "website": "https://www.startupdaily.net/",
+    "submission_url": "https://www.startupdaily.net/contact-us/",
+    "category": "Startup Media, Newsletters and Editorial Opportunities",
+    "description": "Check the current pitching route for a timely, evidence-backed local startup story.",
+    "audience": "Australian and New Zealand startup readers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": [
+      "Australia and New Zealand"
+    ],
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Check the current pitching route for a timely, evidence-backed local startup story.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check the current pitching route for a timely, evidence-backed local startup story.",
+    "advantages": "Check the current pitching route for a timely, evidence-backed local startup story.",
+    "limitations": "A local connection and editorial relevance matter. Coverage is discretionary.",
+    "evidence_urls": [
+      "https://www.startupdaily.net/contact-us/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "tech-in-asia",
+    "name": "Tech in Asia",
+    "website": "https://www.techinasia.com/",
+    "submission_url": "https://www.techinasia.com/contact",
+    "category": "Startup Media, Newsletters and Editorial Opportunities",
+    "description": "Check the current contact route for a timely story with a substantiated Asia angle.",
+    "audience": "Asian technology ecosystem readers",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": [
+      "Asia"
+    ],
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Check the current contact route for a timely story with a substantiated Asia angle.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Check the current contact route for a timely story with a substantiated Asia angle.",
+    "advantages": "Check the current contact route for a timely story with a substantiated Asia angle.",
+    "limitations": "Verify that your inquiry reaches the newsroom. Coverage is discretionary.",
+    "evidence_urls": [
+      "https://www.techinasia.com/contact"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "techcrunch-tips",
+    "name": "TechCrunch tips",
+    "website": "https://techcrunch.com/",
+    "submission_url": "https://techcrunch.com/contact-us/",
+    "category": "Startup Media, Newsletters and Editorial Opportunities",
+    "description": "Send one factual, timely tip with a demo and public evidence.",
+    "audience": "Startup and technology reporters",
+    "supported_product_types": [
+      "saas",
+      "ai",
+      "developer tool",
+      "mobile app",
+      "web app",
+      "open source",
+      "other"
+    ],
+    "eligible_product_stages": [
+      "beta",
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Send one factual, timely tip with a demo and public evidence.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Send one factual, timely tip with a demo and public evidence.",
+    "advantages": "Send one factual, timely tip with a demo and public evidence.",
+    "limitations": "Editors decide coverage. Use the editorial route and disclose your role.",
+    "evidence_urls": [
+      "https://techcrunch.com/contact-us/"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  },
+  {
+    "id": "venturebeat",
+    "name": "VentureBeat",
+    "website": "https://venturebeat.com/",
+    "submission_url": "https://venturebeat.com/contact-2",
+    "category": "Startup Media, Newsletters and Editorial Opportunities",
+    "description": "Pitch an enterprise AI or infrastructure story with an externally useful angle.",
+    "audience": "Enterprise technology readers",
+    "supported_product_types": [
+      "ai",
+      "saas",
+      "developer tool"
+    ],
+    "eligible_product_stages": [
+      "mvp",
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "editorial",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Pitch an enterprise AI or infrastructure story with an externally useful angle.",
+    "promotion_rules": null,
+    "prohibited_behaviors": null,
+    "estimated_effort": "high",
+    "best_use_case": "Pitch an enterprise AI or infrastructure story with an externally useful angle.",
+    "advantages": "Pitch an enterprise AI or infrastructure story with an externally useful angle.",
+    "limitations": "Read current pitch guidance and choose the editorial contact route.",
+    "evidence_urls": [
+      "https://venturebeat.com/contact-2"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "editorial exposure"
+    ],
+    "eligibility_note": null
+  }
+]

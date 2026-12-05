@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Global Startup Distribution Directory",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "website",
+      "submission_url",
+      "category",
+      "description",
+      "audience",
+      "supported_product_types",
+      "eligible_product_stages",
+      "supported_regions",
+      "submission_model",
+      "free_submission",
+      "price_usd",
+      "original_price",
+      "original_currency",
+      "pricing_notes",
+      "review_required",
+      "submission_requirements",
+      "promotion_rules",
+      "prohibited_behaviors",
+      "estimated_effort",
+      "best_use_case",
+      "advantages",
+      "limitations",
+      "evidence_urls",
+      "evidence_type",
+      "verification_status",
+      "last_checked",
+      "traffic_verified",
+      "objectives",
+      "eligibility_note"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "website": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "submission_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "category": {
+        "enum": [
+          "AI Product Directories",
+          "Beta Testing and Early Adopter Communities",
+          "Business and Product Discovery Networks",
+          "Developer and Open Source Communities",
+          "Founder and Entrepreneur Communities",
+          "Product Launch Platforms",
+          "Software Discovery Directories",
+          "Startup Media, Newsletters and Editorial Opportunities"
+        ]
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "audience": {
+        "type": "string",
+        "minLength": 1
+      },
+      "supported_product_types": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "saas",
+            "ai",
+            "developer tool",
+            "mobile app",
+            "web app",
+            "open source",
+            "other"
+          ]
+        }
+      },
+      "eligible_product_stages": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "idea",
+            "pre-launch",
+            "beta",
+            "mvp",
+            "live"
+          ]
+        }
+      },
+      "supported_regions": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "submission_model": {
+        "enum": [
+          "free",
+          "free_queue",
+          "freemium",
+          "paid",
+          "editorial",
+          "community",
+          "unknown"
+        ]
+      },
+      "free_submission": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "price_usd": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "original_price": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "original_currency": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[A-Z]{3}$"
+      },
+      "pricing_notes": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "review_required": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "submission_requirements": {
+        "type": "string",
+        "minLength": 1
+      },
+      "promotion_rules": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "prohibited_behaviors": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "estimated_effort": {
+        "type": "string",
+        "minLength": 1
+      },
+      "best_use_case": {
+        "type": "string",
+        "minLength": 1
+      },
+      "advantages": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limitations": {
+        "type": "string",
+        "minLength": 1
+      },
+      "evidence_urls": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      },
+      "evidence_type": {
+        "const": "official"
+      },
+      "verification_status": {
+        "enum": [
+          "verified",
+          "partial"
+        ]
+      },
+      "last_checked": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "traffic_verified": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "objectives": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "feedback",
+            "beta testers",
+            "discovery",
+            "customer acquisition",
+            "editorial exposure"
+          ]
+        }
+      },
+      "eligibility_note": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      }
+    }
+  }
+}
