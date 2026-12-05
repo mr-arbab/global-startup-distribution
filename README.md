@@ -31,6 +31,6 @@ Clone the project and run `python3 -m http.server 8000 --directory docs` to open
 
 A verification date records the source review. It does not establish acceptance, public visibility, traffic, backlinks or conversion. Read current platform terms before spending or posting. [Research](research/demand-intelligence.md) · [Competitor analysis](research/competitor-analysis.md)
 
-Suggest new channels or corrections through [GitHub Issues](https://github.com/mr-arbab/global-startup-distribution/issues/new/choose). See [contribution guidance](CONTRIBUTING.md) and [the PhynixClub community](https://joinphynixclub.com/).
+Suggest new channels or corrections through [GitHub Issues](https://github.com/mr-arbab/global-startup-distribution/issues/new/choose). See [contribution guidance](CONTRIBUTING.md) and [the PhynixClub guide](https://joinphynixclub.com/explore/p/4a4daaae-6075-4c71-917d-4925db4ea697).
 
 Code uses [MIT](LICENSE). Original data annotations use [CC BY 4.0](DATA-LICENSE).

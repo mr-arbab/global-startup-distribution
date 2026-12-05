@@ -29,7 +29,7 @@ h2 { font-size: 1.65rem; }
 h3 { font-size: 1.25rem; margin-block: .35rem; }
 .intro p:last-child { max-width: 53ch; margin-bottom: 0; }
 form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .85rem; padding: 1rem; background: white; border: 1px solid var(--line); }
-label { display: grid; gap: .3rem; font-weight: 650; min-width: 0; }
+label { display: grid; grid-template-columns: minmax(0, 1fr); gap: .3rem; font-weight: 650; min-width: 0; }
 input, select, button { font: inherit; color: var(--ink); background: white; border: 1px solid #647c8b; border-radius: .2rem; min-height: 2.8rem; max-width: 100%; padding: .4rem .55rem; }
 button { align-self: end; width: fit-content; cursor: pointer; }
 button:hover { background: var(--sky); }
