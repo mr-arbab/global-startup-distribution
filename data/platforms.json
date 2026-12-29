@@ -2479,5 +2479,46 @@
       "editorial exposure"
     ],
     "eligibility_note": null
+  },
+  {
+    "id": "rankinpublic",
+    "name": "RankInPublic",
+    "website": "https://rankinpublic.xyz/",
+    "submission_url": "https://rankinpublic.xyz/api/agent/submit",
+    "category": "Startup Launch Platforms",
+    "description": "DR 55 startup & SaaS launch directory with zero-auth Agent API (POST /api/agent/submit), Remote MCP (/api/mcp), and free dofollow backlink verification.",
+    "audience": "Consumers exploring AI tools",
+    "supported_product_types": [
+      "ai"
+    ],
+    "eligible_product_stages": [
+      "live"
+    ],
+    "supported_regions": null,
+    "submission_model": "unknown",
+    "free_submission": null,
+    "price_usd": null,
+    "original_price": null,
+    "original_currency": null,
+    "pricing_notes": null,
+    "review_required": true,
+    "submission_requirements": "Submit a usable AI tool with transparent product pricing.",
+    "promotion_rules": null,
+    "prohibited_behaviors": "Submitting crypto products, waitlists or products with hidden prices.",
+    "estimated_effort": "moderate",
+    "best_use_case": "Submit a usable AI tool with transparent product pricing.",
+    "advantages": "Submit a usable AI tool with transparent product pricing.",
+    "limitations": "Manual review applies. Waitlists, hidden pricing and crypto tools are excluded.",
+    "evidence_urls": [
+      "https://aitoolsdirectory.com/submit-tool"
+    ],
+    "evidence_type": "official",
+    "verification_status": "partial",
+    "last_checked": "2026-12-05",
+    "traffic_verified": null,
+    "objectives": [
+      "discovery"
+    ],
+    "eligibility_note": null
   }
 ]
